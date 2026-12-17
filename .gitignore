@@ -1,0 +1,8 @@
+# Installers and build output go to GitHub Releases, never into the repository
+*.exe
+*.blockmap
+*.asar
+*.7z
+dist/
+node_modules/
+app/

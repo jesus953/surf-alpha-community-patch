@@ -1,0 +1,44 @@
+Surf Alpha - community patch
+============================
+
+UNOFFICIAL. This project is not affiliated with, endorsed by, or supported by Deta GmbH.
+
+Surf 0.5.18 (the "alpha") is closed-source software by Deta GmbH (https://deta.surf). The installer published
+in this project's Releases contains the Surf alpha, modified, and is redistributed with the permission of its
+author. All rights to Surf, its code, and the names and logos "Surf" and "Deta" remain with Deta GmbH; no licence
+to them is granted by this project. The Surf and Deta logos appear in the program only because they are part of
+the original alpha.
+
+The open-source Surf (https://github.com/deta/surf, Apache-2.0, versions 1.x) is a different product and is not
+used here.
+
+Surf is built on Electron and Chromium and bundles third-party open-source components. Their licences ship with
+the program: LICENSE.electron.txt and LICENSES.chromium.html in the installation folder, and the licence files
+of each bundled package inside resources\app.asar.
+
+The files in this repository (patches/, docs/, build/ and the texts) were written for this community patch and are
+released under the MIT License (see LICENSE). patches/out/main/index.js is Deta's 3-line entry file with one added
+line; the MIT License covers that added line only. The MIT License does not cover Surf, Deta's code, or anything
+else inside the installer, which remain Deta's.
+
+---
+
+NO OFICIAL. Este proyecto no tiene relación con Deta GmbH, ni cuenta con su respaldo ni con su soporte.
+
+Surf 0.5.18 (la «alpha») es software de código cerrado de Deta GmbH (https://deta.surf). El instalador publicado
+en las Releases de este proyecto contiene la alpha de Surf, modificada, y se redistribuye con permiso de su autor.
+Todos los derechos sobre Surf, su código y los nombres y logotipos «Surf» y «Deta» siguen siendo de Deta GmbH;
+este proyecto no concede ninguna licencia sobre ellos. Los logotipos de Surf y de Deta aparecen en el programa
+solo porque forman parte de la alpha original.
+
+El Surf de código abierto (https://github.com/deta/surf, Apache-2.0, versiones 1.x) es otro producto y no se usa
+aquí.
+
+Surf está construido sobre Electron y Chromium e incluye componentes de código abierto de terceros. Sus licencias
+van con el programa: LICENSE.electron.txt y LICENSES.chromium.html en la carpeta de instalación, y los archivos de
+licencia de cada paquete dentro de resources\app.asar.
+
+Los archivos de este repositorio (patches/, docs/, build/ y los textos) se escribieron para este parche de la
+comunidad y se publican con la licencia MIT (ver LICENSE). patches/out/main/index.js es el archivo de entrada de
+3 líneas de Deta con una línea añadida; la licencia MIT cubre solo esa línea. La licencia MIT no cubre Surf, el
+código de Deta ni nada más de lo que va dentro del instalador, que sigue siendo de Deta.

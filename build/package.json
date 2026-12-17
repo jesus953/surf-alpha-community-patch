@@ -1,0 +1,51 @@
+{
+  "name": "surf",
+  "productName": "Surf",
+  "version": "0.5.18",
+  "description": "Surf alpha 0.5.18 (Deta) - unofficial community patch v2.3",
+  "author": "Surf community patch (unofficial)",
+  "private": true,
+  "build": {
+    "appId": "ea.browser.deta.surf",
+    "productName": "Surf",
+    "electronVersion": "37.2.6",
+    "npmRebuild": false,
+    "directories": {
+      "buildResources": "buildres",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "buildres/icon.ico",
+      "signAndEditExecutable": false,
+      "executableName": "Surf"
+    },
+    "nsis": {
+      "artifactName": "Surf-0.5.18-patched-v2.3-setup.${ext}",
+      "oneClick": false,
+      "perMachine": true,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Surf",
+      "uninstallDisplayName": "Surf",
+      "deleteAppDataOnUninstall": false,
+      "multiLanguageInstaller": true,
+      "installerLanguages": [
+        "en_US",
+        "es_ES"
+      ],
+      "include": "buildres/installer.nsh"
+    },
+    "publish": null,
+    "copyright": "Surf (c) 2025 Deta GmbH. Unofficial community patch, not affiliated with Deta."
+  }
+}
